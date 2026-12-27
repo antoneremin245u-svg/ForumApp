@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Форум</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_search">Поиск</string>
+    <string name="nav_create">Создать</string>
+    <string name="nav_notifications">Уведомления</string>
+    <string name="nav_profile">Профиль</string>
+
+    <string name="login_title">Добро пожаловать</string>
+    <string name="login_subtitle">Войдите в свой аккаунт, чтобы продолжить общение</string>
+    <string name="hint_username">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="hint_display_name">Отображаемое имя</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_go_register">Нет аккаунта? Зарегистрироваться</string>
+    <string name="demo_hint">Демо-администратор: admin / admin123\nПользователь: alex / 123456</string>
+
+    <string name="register_title">Создать аккаунт</string>
+    <string name="register_subtitle">Присоединяйтесь к нашему сообществу</string>
+    <string name="btn_register">Зарегистрироваться</string>
+    <string name="btn_go_login">Уже есть аккаунт? Войти</string>
+
+    <string name="error_empty_field">Заполните это поле</string>
+    <string name="error_short_password">Пароль должен содержать минимум 4 символа</string>
+    <string name="msg_register_success">Регистрация прошла успешно</string>
+
+    <string name="feed_title">Лента публикаций</string>
+    <string name="empty_feed">Публикаций пока нет</string>
+    <string name="search_hint">Поиск по заголовку или тексту…</string>
+    <string name="all_categories">Все категории</string>
+
+    <string name="create_post_title">Новая публикация</string>
+    <string name="hint_post_title">Заголовок публикации</string>
+    <string name="hint_post_content">Поделитесь своими мыслями или задайте вопрос…</string>
+    <string name="label_category">Категория</string>
+    <string name="btn_attach_image">Прикрепить изображение</string>
+    <string name="btn_remove_image">Убрать изображение</string>
+    <string name="btn_publish">Опубликовать</string>
+    <string name="msg_post_published">Публикация успешно создана</string>
+
+    <string name="post_detail_title">Публикация</string>
+    <string name="comments_header">Комментарии</string>
+    <string name="hint_comment">Написать комментарий…</string>
+    <string name="no_comments">Пока нет комментариев. Будьте первым!</string>
+    <string name="btn_delete">Удалить</string>
+
+    <string name="notifications_title">Уведомления</string>
+    <string name="no_notifications">Новых уведомлений пока нет</string>
+
+    <string name="profile_title">Мой профиль</string>
+    <string name="my_posts_header">Мои публикации</string>
+    <string name="btn_edit_profile">Редактировать профиль</string>
+    <string name="btn_admin_panel">Панель администратора</string>
+    <string name="btn_logout">Выйти из аккаунта</string>
+    <string name="label_dark_theme">Тёмная тема</string>
+    <string name="hint_bio">О себе</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+
+    <string name="admin_title">Панель администратора</string>
+    <string name="tab_stats">Статистика</string>
+    <string name="tab_posts">Посты</string>
+    <string name="tab_comments">Комменты</string>
+    <string name="tab_users">Люди</string>
+    <string name="tab_categories">Категории</string>
+    <string name="btn_add_category">Добавить категорию</string>
+    <string name="hint_category_name">Название категории</string>
+    <string name="hint_category_desc">Краткое описание</string>
+    <string name="search_title">Поиск</string>
+    <string name="hint_search">Поиск публикаций...</string>
+    <string name="no_search_results">По вашему запросу ничего не найдено</string>
+</resources>

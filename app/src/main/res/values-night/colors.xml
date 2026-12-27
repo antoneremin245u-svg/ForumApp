@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">@color/bg_screen_dark</color>
+    <color name="bg_card">@color/bg_card_dark</color>
+    <color name="text_primary">@color/text_primary_dark</color>
+    <color name="text_secondary">@color/text_secondary_dark</color>
+    <color name="divider">@color/divider_dark</color>
+    <color name="input_bg">@color/input_bg_dark</color>
+</resources>
